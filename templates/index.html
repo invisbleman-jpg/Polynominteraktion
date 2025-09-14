@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polynominteraktion</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+
+    <h1>Polynominteraktion</h1>
+
+    <div>
+        <form action="/" method="post">
+            <input class="boxes_for_the_input_equation" name="x1" type="text"><span>x</span> <input class="boxes_for_the_input_equation" name="y1" type="text"><span>y</span> <input class="boxes_for_the_input_equation" name="z1" type="text"><span>z</span> = <input class="boxes_for_the_input_equation" name="r1"> <span>| *</span><input class="boxes_for_the_input_equation" name="n1" type="text">
+            <br><button type="submit">+</button><br>
+            <input class="boxes_for_the_input_equation" name="x2" type="text"><span>x</span> <input class="boxes_for_the_input_equation"name="y2" type="text"><span>y</span> <input class="boxes_for_the_input_equation" name="z2" type="text"><span>z</span> = <input class="boxes_for_the_input_equation" name="r2"><span>| *</span><input class="boxes_for_the_input_equation" name="n2" type="text">
+            <br> <br>
+            <textarea>{{output1}}</textarea>
+        </form>
+    </div>
+</body>
+</html>

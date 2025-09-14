@@ -1,0 +1,38 @@
+h1{
+    font-size: 50px;
+    }
+html{
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    }
+div{
+    text-align: center;
+        height: 90%;
+}
+.boxes_for_the_input_equation{
+    width: 40px;
+}
+button{
+    margin-top: 3px;
+    margin-bottom: 3px;
+    background-color: black;
+    color: white;
+}
+input{
+    font-size: 50px;
+    background-color: black;
+    color: white;
+}
+button{
+        font-size: 50px;
+}
+span{
+    font-size: 50px;
+}
+textarea{
+    font-size: 50px;
+    background-color: black;
+    color: white;
+    max-width: 90%;
+}
